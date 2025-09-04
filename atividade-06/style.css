@@ -1,0 +1,116 @@
+h1{
+    color: blue;    
+}
+p{
+    font-family: Arial;
+}
+body{
+    background-color: lightgrey;
+}
+
+ul{
+ 
+    color: green;
+}
+
+li{
+     margin: 20px;   /* espaço externo (fora da lista) */
+ 
+}
+
+ a {
+      text-decoration: none;  /* remove o sublinhado */
+      color: purple;           /*    define a cor do link */
+      
+    }
+a:hover {
+      color: orange;          /*    define a cor do link quando o mouse passa por cima */
+    }
+
+    
+    #homemdeferro{
+        width: 300px;
+        border: 2px solid black;
+        border-radius: 10px; /* bordas arredondadas */
+       
+    }
+
+    #div01 {
+        text-align: center;
+        background-color: rgb(14, 185, 243);
+        width: 50%;
+        margin: 0 auto; /* centraliza horizontalmente */
+    }
+
+table {
+    border-collapse: collapse; 
+    width:10px;
+    margin: 50px;
+   
+}
+
+th {
+    background-color: #d21212; 
+}
+
+th, td {
+    border: 1px solid black; 
+    padding: 8px; 
+    text-align: left; 
+}
+
+input[type="text"], input[type="email"], textarea {
+    width: 250px; 
+    border-radius: 30px; 
+}
+
+
+input[type="submit"]  {
+    background-color: rgb(13, 134, 13);
+}
+input[value=Enviar] {
+  color: white;
+}
+
+#section01 {
+    background-color: rgb(140, 18, 18);
+    padding: 20px;
+   box-shadow: 10px 10px 5px grey; /* sombra */
+   margin: 20px;
+}
+
+#section02 {
+    background-color: rgb(18, 140, 51);
+    padding: 20px;
+   box-shadow: 10px 10px 5px grey; /* sombra */
+      margin: 20px;
+}
+
+#section03 {
+    background-color: rgb(18, 51, 140);
+    padding: 20px;
+   box-shadow: 10px 10px 5px grey; /* sombra */
+      margin: 20px;
+    }
+
+    .container {
+        display: flex;
+        justify-content: space-between; /* Espaçamento uniforme entre os itens */
+        background-color: white;
+        padding: 20px;
+        border: solid#d21212;
+        max-width: 450px;
+        height: 800px;
+        flex-wrap: wrap; /* Permite que os itens quebrem para a próxima linha se necessário */
+       
+    }
+
+    .foto {
+        display: flex;
+        width: 150px;
+        height: 100px;
+        border: 2px solid black;
+        border-radius: 10px; /* bordas arredondadas */
+         justify-content: space-around; /* Espaçamento uniforme entre os itens */
+
+    }
